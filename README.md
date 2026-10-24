@@ -64,7 +64,7 @@ row-level security to every table, so each org has its own comparisons.
 Add to the host's `layers.ts` (after the app layers, before `dev`):
 
 ```ts
-{ id: 'compare', pkg: '@nuxtinator/compare', repo: 'Nuxtinator/layer-compare', subdir: '.', tagPrefix: 'v' }
+{ id: 'compare', pkg: '@nuxtinator/compare', repo: 'Nuxtinator/layer-compare', subdir: '', tagPrefix: 'v' }
 ```
 
 then `bun run setup`. To work on a local checkout, set

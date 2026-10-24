@@ -359,13 +359,13 @@ const topicMenu = computed(() => [[
           <table class="w-full text-sm border-collapse">
             <thead>
               <tr class="bg-(--ui-bg-elevated)">
-                <th class="sticky left-0 z-10 bg-(--ui-bg-elevated) text-left font-semibold p-3 min-w-56 border-b border-(--ui-border)">
+                <th class="sm:sticky sm:left-0 z-10 bg-(--ui-bg-elevated) text-left font-semibold p-2 sm:p-3 w-[38vw] sm:w-auto sm:min-w-56 border-b border-(--ui-border)">
                   Question
                 </th>
                 <th
                   v-for="(o, i) in options"
                   :key="o.id"
-                  class="text-left font-semibold p-3 min-w-56 border-b border-l border-(--ui-border) align-top"
+                  class="text-left font-semibold p-2 sm:p-3 min-w-[55vw] sm:min-w-56 border-b border-l border-(--ui-border) align-top"
                 >
                   <div class="flex items-start justify-between gap-1">
                     <div class="min-w-0">
@@ -423,13 +423,13 @@ const topicMenu = computed(() => [[
                 :key="q.id"
                 class="align-top"
               >
-                <th class="sticky left-0 z-10 bg-(--ui-bg) text-left font-medium p-3 border-b border-(--ui-border)">
+                <th class="sm:sticky sm:left-0 z-10 bg-(--ui-bg) text-left font-medium p-2 sm:p-3 w-[38vw] sm:w-auto break-words border-b border-(--ui-border)">
                   <div class="flex items-start justify-between gap-1">
                     <div class="min-w-0">
                       <div>{{ q.question }}</div>
                       <div
                         v-if="q.detail_md"
-                        class="text-xs font-normal text-(--ui-text-muted) mt-0.5"
+                        class="hidden sm:block text-xs font-normal text-(--ui-text-muted) mt-0.5"
                       >
                         {{ compareExcerpt(q.detail_md, 120) }}
                       </div>
@@ -455,7 +455,7 @@ const topicMenu = computed(() => [[
                 >
                   <button
                     type="button"
-                    class="w-full h-full min-h-16 text-left p-3 space-y-1.5 hover:bg-(--ui-bg-elevated) transition-colors"
+                    class="w-full h-full min-h-16 text-left p-2 sm:p-3 space-y-1.5 hover:bg-(--ui-bg-elevated) transition-colors"
                     @click="openCell(q, o)"
                   >
                     <template v-if="cell(q, o)">
@@ -491,7 +491,7 @@ const topicMenu = computed(() => [[
               </tr>
               <tr v-if="canWrite">
                 <td
-                  class="sticky left-0 bg-(--ui-bg) p-2"
+                  class="sm:sticky sm:left-0 bg-(--ui-bg) p-2"
                   :colspan="1"
                 >
                   <UButton
